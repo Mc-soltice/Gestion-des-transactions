@@ -1,0 +1,22 @@
+POST http://localhost:8000/api/transactions/
+Content-Type: application/json
+
+
+{
+    "description": "Salaire",
+    "amount": 2003120
+}
+
+###
+GET http://localhost:8000/api/transactions/
+
+
+###
+GET http://localhost:8000/api/transactions/
+###
+
+DELETE http://localhost:8000/api/transactions/6c829eed-bc22-4dab-bc1d-4e8b935f21e3/
+###
+
+PATCH http://localhost:8000/api/transactions/
+
